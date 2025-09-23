@@ -19,20 +19,20 @@ function calcular() {
     // calcular margem de lucro em %
     let margem = (lucro/preco) * 100;
 
-    let cor;
+    // definir classe de cor para a margem
+    let classeMargem;
     if (margem < 20) {
-        cor = 'red';
+        classeMargem = 'ruim';
     } else if (margem >= 20 && margem <= 40) {
-        cor = 'orange';
+        classeMargem = 'media';
     } else {
-        cor = 'green';
+        classeMargem = 'boa';
     }
 
-    // resultado final e formatado
-    document.getElementById('resultado').innerHTML = `
-        Lucro: R$ ${lucro.toFixed(2)} <br>
-        Markup: ${markup.toFixed(2)}x <br>
-        Margem de Lucro: ${margem.toFixed(2)}%
-    `;
-    document.getElementById('resultado').style.color = cor;
+    // Montar os cards de resultado
+  document.getElementById("resultado").innerHTML = `
+    <div class="card lucro">💰 Lucro: R$${lucro.toFixed(2)}</div>
+    <div class="card markup">📈 Markup: ${markup.toFixed(2)}x</div>
+    <div class="card margem ${classeMargem}">📊 Margem de Lucro Real: ${margem.toFixed(2)}%</div>
+  `;
 }
