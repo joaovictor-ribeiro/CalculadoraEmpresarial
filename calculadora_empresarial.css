@@ -36,7 +36,19 @@
     }
     .resultado {
       margin-top: 20px;
-      padding: 10px;
-      background: #f1f1f1;
-      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
+    .card{
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      color: white;
+    }
+    .card.lucro {background: #6c757d;}
+    .card.markup {background: #17a2b8;}
+    .card.margem.ruim {background: red;}
+    .card.margem.media {background: orange;}
+    .card.margem.boa {background: green;}
